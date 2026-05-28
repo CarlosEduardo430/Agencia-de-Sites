@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Padaria 4 Trigos🌾</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #1f1f1f;
+      color: #f2f2f2;
+    }
+
+    header {
+      background: #161616;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+      color: #d6a56c;
+      font-size: 28px;
+    }
+
+    nav a {
+      color: #e5e5e5;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #d6a56c;
+    }
+
+    /* BANNER MAIOR */
+
+    .banner {
+      height: 90vh;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("../Padaria/img/banner.png");
+
+      background-size: cover;
+      background-position: center;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+      padding: 20px;
+    }
+
+    .banner-content h2 {
+      font-size: 60px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .banner-content p {
+      font-size: 22px;
+      color: #d9d9d9;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: #d6a56c;
+      color: #111;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #f0bc7f;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .titulo {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 50px;
+      color: #d6a56c;
+    }
+
+    .sobre {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #d0d0d0;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #2a2a2a;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: 1px solid #333;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      color: #d6a56c;
+    }
+
+    .card-content p {
+      color: #cfcfcf;
+      line-height: 1.6;
+    }
+
+    .contato {
+      max-width: 700px;
+      margin: auto;
+      background: #2a2a2a;
+      padding: 40px;
+      border-radius: 14px;
+      border: 1px solid #333;
+    }
+
+    .contato form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contato input,
+    .contato textarea {
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #1a1a1a;
+      color: white;
+      font-size: 16px;
+    }
+
+    .contato button {
+      padding: 15px;
+      border: none;
+      background: #d6a56c;
+      color: #111;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .contato button:hover {
+      background: #f0bc7f;
+    }
+
+    footer {
+      background: #141414;
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #333;
+      color: #bdbdbd;
+    }
+
+    @media(max-width:768px) {
+
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 10px;
+      }
+
+      .banner-content h2 {
+        font-size: 40px;
+      }
+
+      .banner-content p {
+        font-size: 18px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>4 Trigos🌾</h1>
+
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#paes">Pães</a>
+      <a href="#pizzas">Pizzas</a>
+      <a href="#bolos">Bolos</a>
+      <a href="#cafes">Cafés</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+
+  <section class="banner">
+      <a href="#paes" class="btn">Ver Cardápio</a>
+    </div>
+
+  </section>
+
+  <!-- SOBRE -->
+
+  <section id="sobre">
+
+    <h2 class="titulo">Sobre Nós</h2>
+
+    <p class="sobre">
+      Na 4 Trigos, cada receita é feita com paixão, tradição e o aroma irresistível do pão quentinho saindo do forno.
+      Aqui, os quatro trigos representam qualidade, sabor, cuidado e aquele toque caseiro que transforma qualquer
+      momento do dia em algo especial. Do café da manhã ao lanche da tarde, oferecemos pães artesanais, doces
+      fresquinhos e delícias preparadas diariamente para conquistar seu paladar. Venha sentir o sabor da tradição em
+      cada mordida!
+    </p>
+
+  </section>
+
+  <!-- PÃES -->
+
+  <section id="paes">
+
+    <h2 class="titulo">Pães</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../Padaria/img/paofrances.jpg">
+
+        <div class="card-content">
+          <h3>Pão Francês</h3>
+          <p>Crocante por fora, macio por dentro e sempre fresquinho: o tradicional pão francês perfeito para começar o
+            dia com muito sabor e qualidade.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/paodequeijo.jpg">
+
+        <div class="card-content">
+          <h3>Pão de Queijo</h3>
+          <p>Quentinho, macio e irresistivelmente saboroso: nosso pão de queijo tem a combinação perfeita de crocância
+            por fora e muito queijo derretendo por dentro.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/baguete.jpg">
+
+        <div class="card-content">
+          <h3>Sanduiche de baguete</h3>
+          <p>Preparado na baguete crocante e fresquinha, nosso sanduíche combina ingredientes selecionados e muito
+            recheio para um sabor irresistível em cada mordida.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/paointegral.jpg">
+
+        <div class="card-content">
+          <h3>Pão Integral</h3>
+          <p>Leve, nutritivo e cheio de sabor: nosso pão integral é feito com grãos selecionados para oferecer mais
+            saúde e maciez em cada fatia.</p>
+        </div>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <!-- PIZZAS -->
+
+  <section id="pizzas">
+
+    <h2 class="titulo">Pizzas</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../Padaria/img/pizzacalabresa.jpg">
+
+        <div class="card-content">
+          <h3>Pizza de Calabresa</h3>
+          <p>A clássica que nunca decepciona: molho especial, queijo derretido e calabresa fatiada na medida certa,
+            finalizada com cebola fresca e muito sabor em cada pedaço! </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/pizzamarguerita.jpg">
+
+        <div class="card-content">
+          <h3>Pizza de Marguerita</h3>
+          <p>Simples, clássica e irresistível: a Pizza Margherita combina molho de tomate fresco, muito queijo, tomates
+            selecionados e manjericão aromático para um sabor leve e cheio de tradição italiana. </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/pizzacatupiry.jpg">
+
+        <div class="card-content">
+          <h3>Pizza de frango com catupiry</h3>
+          <p>A combinação perfeita para quem ama sabor: frango desfiado bem temperado com o cremoso Catupiry, sobre uma
+            camada generosa de queijo derretido e molho especial. Cada fatia é pura cremosidade e sabor! </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/pizzaportuguesa.jpg">
+
+        <div class="card-content">
+          <h3>Pizza Portuguesa</h3>
+          <p>Uma explosão de sabores em cada fatia: presunto, ovos, cebola, queijo, ervilha e azeitonas combinados sobre
+            um molho especial para criar a irresistível tradição da Pizza Portuguesa.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- BOLOS -->
+
+  <section id="bolos">
+
+    <h2 class="titulo">Bolos</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../Padaria/img/bolodechocolate.jpg">
+
+        <div class="card-content">
+          <h3>Bolo de Chocolate</h3>
+          <p>Fofo, irresistível e cheio de sabor: nosso bolo de chocolate é preparado com massa macia e uma cobertura
+            cremosa que derrete na boca a cada pedaço.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/bolodefuba.jpg">
+
+        <div class="card-content">
+          <h3>Bolo de Fubá</h3>
+          <p>Com sabor caseiro e aquele cheirinho de café da tarde, nosso bolo de fubá é macio, fofinho e perfeito para
+            qualquer momento do dia.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/bolocenourachocolate.jpg">
+
+        <div class="card-content">
+          <h3>Bolo de Cenoura com Chocolate</h3>
+          <p>Feito com uma massa leve e fofinha de cenoura, nosso bolo ganha ainda mais sabor com uma irresistível
+            cobertura cremosa de chocolate que derrete na boca.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/ninhocommorango.jpg">
+
+        <div class="card-content">
+          <h3>Bolo de Ninho com Morango</h3>
+          <p>A combinação perfeita entre o sabor suave do leite Ninho e a frescura dos morangos: um bolo cremoso,
+            delicado
+            e irresistível em cada pedaço.</p>
+        </div>
+      </div>
+
+    </div>
+
+
+    </div>
+
+  </section>
+
+  <!-- CAFÉS -->
+
+  <section id="cafes">
+
+    <h2 class="titulo">Cafés</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../Padaria/img/cafeexpresso.jpg">
+
+        <div class="card-content">
+          <h3>Café Expresso</h3>
+          <p>Intenso, aromático e preparado na hora: nosso café expresso entrega o equilíbrio perfeito entre sabor e
+            energia em cada gole.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/capuccino.jpg">
+
+        <div class="card-content">
+          <h3>Cappuccino</h3>
+          <p>Cremoso, aromático e irresistível: nosso cappuccino combina café encorpado, leite vaporizado e um toque
+            especial de sabor para aquecer seu dia.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/cafecomleite.jpg">
+
+        <div class="card-content">
+          <h3>Café com Leite</h3>
+          <p>A combinação perfeita do café encorpado com o leite cremoso, trazendo um sabor suave, quentinho e
+            aconchegante para qualquer hora do dia.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../Padaria/img/macchiato.jpg">
+
+        <div class="card-content">
+          <h3>Macchiato</h3>
+          <p>Elegante e marcante: o macchiato une a intensidade do café expresso com um toque suave de leite cremoso
+            para uma experiência única em cada gole.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTATO -->
+
+  <section id="contato">
+
+    <h2 class="titulo">Contato</h2>
+
+    <div class="contato">
+
+      <form>
+
+        <input type="text" placeholder="Seu nome">
+
+        <input type="email" placeholder="Seu e-mail">
+
+        <textarea rows="5" placeholder="Sua mensagem"></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Padaria 4 Trigos🌾 
+  </footer>
+
+</body>
+
+</html>
