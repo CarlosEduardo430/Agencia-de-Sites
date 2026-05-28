@@ -1,0 +1,706 @@
+/* RESET */
+/* =======================================
+   RESET
+======================================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#dfdcdc;
+  overflow-x:hidden;
+}
+
+/* =======================================
+   HEADER
+======================================= */
+header{
+  width:100%;
+  height:90px;
+
+  background:linear-gradient(90deg,#673b79,#9e57c2);
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 7%;
+
+  position:fixed;
+  top:0;
+  left:0;
+
+  z-index:1000;
+}
+
+/* LOGO */
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo img{
+  width:55px;
+}
+
+.logo h1{
+  color:rgb(250, 250, 250);
+  font-size:42px;
+  font-weight:800;
+  line-height:1;
+}
+
+.logo span{
+  color:#ff4fd8;
+}
+
+/* MENU */
+nav{
+  display:flex;
+  gap:38px;
+}
+
+nav a{
+  text-decoration:none;
+  color:rgb(253, 251, 251);
+  font-size:14px;
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:"";
+
+  width:0%;
+  height:2px;
+
+  background:#ff4fd8;
+
+  position:absolute;
+  left:0;
+  bottom:-8px;
+
+  transition:0.4s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+/* BOTÃO */
+.pedido-btn{
+  background:linear-gradient(90deg,#ff4fd8,#b937ff);
+
+  color:rgb(228, 207, 207);
+  text-decoration:none;
+
+  padding:14px 24px;
+
+  border-radius:10px;
+
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  font-size:14px;
+  font-weight:600;
+
+  transition:0.3s;
+}
+
+.pedido-btn:hover{
+  transform:translateY(-3px);
+}
+
+/* =======================================
+   HERO
+======================================= */
+.hero{
+  min-height:760px;
+
+  background:
+  linear-gradient(
+    rgba(68, 60, 60, 0.966),
+    rgba(49, 46, 46, 0.75)
+  ),
+
+  url("img/banner-acai.png");
+
+  background-size:cover;
+  background-position:center;
+
+  padding:180px 7% 120px;
+  background:
+  linear-gradient(
+    rgba(68, 60, 60, 0.966),
+    rgba(49, 46, 46, 0.75)
+  ),
+
+  url("img/banner-acai.png");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  position:relative;
+}
+
+/* CURVA */
+.hero::after{
+  content:"";
+
+  width:100%;
+  height:120px;
+
+  background:#f7f3fb;
+
+  position:absolute;
+  left:0;
+  bottom:-1px;
+
+  border-radius:100% 100% 0 0;
+}
+
+/* TEXTO */
+.hero-text{
+  max-width:560px;
+  z-index:2;
+}
+
+.hero-text h2{
+  color:white;
+
+  font-size:78px;
+  line-height:1;
+
+  font-weight:800;
+
+  margin-bottom:25px;
+}
+
+.hero-text p{
+  color:#f4dcff;
+
+  font-size:20px;
+  line-height:1.8;
+
+  margin-bottom:35px;
+}
+
+/* BOTÕES */
+.hero-buttons{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+
+  margin-bottom:45px;
+}
+
+.btn-roxo{
+  background:linear-gradient(90deg,#ff4fd8,#d946ef);
+
+  border:none;
+
+  padding:17px 28px;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  cursor:pointer;
+}
+
+.btn-borda{
+  background:transparent;
+
+  border:2px solid #ff4fd8;
+
+  padding:17px 28px;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+}
+
+/* BENEFÍCIOS */
+.beneficios{
+  display:flex;
+  gap:28px;
+  flex-wrap:wrap;
+}
+
+.beneficio{
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  color:white;
+
+  font-size:14px;
+}
+
+.beneficio i{
+  color:#ff4fd8;
+  font-size:22px;
+}
+
+/* IMAGEM HERO */
+.hero-image{
+  z-index:2;
+}
+
+.hero-image img{
+  width:650px;
+
+  filter:drop-shadow(0 20px 40px rgba(10, 8, 8, 0.4));
+}
+
+/* =======================================
+   CARDÁPIO
+======================================= */
+.cardapio{
+  padding:120px 7% 80px;
+
+  text-align:center;
+}
+
+/* TITULOS */
+.cardapio h4{
+  color:#c03fff;
+
+  letter-spacing:3px;
+
+  font-size:13px;
+
+  margin-bottom:15px;
+}
+
+.cardapio h2{
+  font-size:58px;
+
+  color:#2b0040;
+
+  margin-bottom:60px;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+/* CARD */
+.card{
+  width:300px;
+
+  background:white;
+
+  border-radius:22px;
+
+  overflow:hidden;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* IMG */
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+/* CONTEÚDO */
+.card-content{
+  padding:25px;
+}
+
+.card h3{
+  color:#2b0040;
+
+  font-size:30px;
+
+  margin-bottom:12px;
+}
+
+.card p{
+  color:#666;
+
+  line-height:1.7;
+
+  margin-bottom:18px;
+}
+
+.card span{
+  display:block;
+
+  color:#d946ef;
+
+  font-size:38px;
+  font-weight:700;
+
+  margin-bottom:20px;
+}
+
+/* BOTÃO CARD */
+.card button{
+  width:100%;
+
+  background:linear-gradient(90deg,#ff4fd8,#b937ff);
+
+  border:none;
+
+  padding:14px;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+
+  cursor:pointer;
+}
+
+/* =======================================
+   COMBO
+======================================= */
+.combo{
+  margin:80px 7%;
+
+  background:
+  linear-gradient(
+    rgba(35,0,50,0.8),
+    rgba(77, 69, 69, 0.8)
+  ),
+
+  url("img/banner-acai.png");
+
+  background-size:cover;
+  background-position:center;
+
+  border-radius:28px;
+
+  padding:70px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+/* TEXTO */
+.combo-text{
+  max-width:500px;
+}
+
+.combo-text h4{
+  color:#ff4fd8;
+
+  letter-spacing:3px;
+
+  font-size:13px;
+
+  margin-bottom:15px;
+}
+
+.combo-text h2{
+  color:white;
+
+  font-size:60px;
+  line-height:1.1;
+
+  margin-bottom:25px;
+}
+
+.combo-text p{
+  color:#f2dfff;
+
+  line-height:1.8;
+
+  margin-bottom:30px;
+}
+
+/* BOTÃO */
+.combo button{
+  background:linear-gradient(90deg,#ff4fd8,#d946ef);
+
+  border:none;
+
+  padding:16px 28px;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+}
+
+/* IMAGEM */
+.combo-image img{
+  width:500px;
+}
+
+/* DESCONTO */
+.desconto{
+  width:180px;
+  height:180px;
+
+  background:linear-gradient(180deg,#ff6be8,#d946ef);
+
+  border-radius:50%;
+
+  position:absolute;
+  right:40px;
+  top:40px;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+
+  color:white;
+}
+
+.desconto span{
+  font-size:18px;
+}
+
+.desconto h3{
+  font-size:60px;
+}
+
+.desconto p{
+  font-size:28px;
+  font-weight:700;
+}
+
+/* =======================================
+   VANTAGENS
+======================================= */
+.vantagens{
+  padding:50px 7% 100px;
+
+  text-align:center;
+}
+
+.vantagens h4{
+  color:#c03fff;
+
+  letter-spacing:3px;
+
+  margin-bottom:50px;
+}
+
+/* GRID */
+.vantagens-grid{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+/* ITEM */
+.vantagem{
+  width:230px;
+}
+
+.vantagem i{
+  width:90px;
+  height:90px;
+
+  border:2px solid #d946ef;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  margin:auto auto 25px;
+
+  color:#d946ef;
+  font-size:35px;
+}
+
+.vantagem h3{
+  color:#2b0040;
+
+  margin-bottom:10px;
+}
+
+.vantagem p{
+  color:#666;
+
+  line-height:1.7;
+}
+
+/* =======================================
+   FOOTER
+======================================= */
+footer{
+  background:linear-gradient(90deg,#9c7bb3,#3f1a61);
+
+  padding:60px 7%;
+
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+
+  gap:40px;
+}
+
+/* LOGO */
+.footer-logo{
+  max-width:280px;
+}
+
+.footer-logo img{
+  width:70px;
+  margin-bottom:15px;
+}
+
+.footer-logo h2{
+  color:white;
+  font-size:40px;
+}
+
+.footer-logo p{
+  color:#e9d8ff;
+  line-height:1.7;
+}
+
+/* REDES */
+.redes{
+  display:flex;
+  gap:18px;
+
+  margin-top:20px;
+}
+
+.redes i{
+  color:#ff4fd8;
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* CONTATO */
+.footer-contato p{
+  color:#f2dfff;
+
+  margin-bottom:15px;
+
+  line-height:1.8;
+}
+
+.footer-contato i{
+  color:#ff4fd8;
+  margin-right:10px;
+}
+
+/* ENDEREÇO (footer) */
+.footer-endereco p{
+  color:white;
+  margin-bottom:15px;
+  line-height:1.8;
+}
+
+/* RESPONSIVO */
+@media(max-width:1100px){
+
+  header{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:20px;
+  }
+
+  nav{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-text h2{
+    font-size:55px;
+  }
+
+  .hero-image img{
+    width:100%;
+  }
+
+  .hero-buttons{
+    justify-content:center;
+  }
+
+  .beneficios{
+    justify-content:center;
+  }
+
+  .combo{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .combo-image img{
+    width:100%;
+  }
+
+  .desconto{
+    position:relative;
+    right:auto;
+    top:auto;
+    margin-top:20px;
+  }
+
+  footer{
+    justify-content:center;
+    text-align:center;
+  }
+
+}
