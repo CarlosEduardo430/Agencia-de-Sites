@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feijoada Quatro Panelas 🫘</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #121212;
+      color: #f1f1f1;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1b1b1b;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #2d2d2d;
+    }
+
+    header h1 {
+      color: #d4a373;
+      font-size: 28px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4a373;
+    }
+
+    .banner {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .banner img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      top: 0;
+      left: 0;
+    }
+
+    .overlay {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 1;
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .banner-content h2 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .banner-content p {
+      font-size: 20px;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 30px;
+      background: #8b5e34;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #a47148;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .titulo {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .titulo h2 {
+      font-size: 40px;
+      color: #d4a373;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #1e1e1e;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #2d2d2d;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #d4a373;
+      margin-bottom: 10px;
+    }
+
+    .sobre {
+      background: #181818;
+      text-align: center;
+      border-top: 1px solid #2d2d2d;
+      border-bottom: 1px solid #2d2d2d;
+    }
+
+    .sobre p {
+      max-width: 850px;
+      margin: auto;
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    .contato {
+      text-align: center;
+    }
+
+    .contato p {
+      margin: 10px 0;
+      color: #ccc;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #0d0d0d;
+      padding: 30px;
+      text-align: center;
+      color: #888;
+      border-top: 1px solid #2d2d2d;
+    }
+
+    @media(max-width:768px) {
+
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .banner-content h2 {
+        font-size: 42px;
+      }
+
+      .banner-content p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Quatro Panelas 🫘</h1>
+
+    <nav>
+      <a href="#feijoadas">Feijoadas</a>
+      <a href="#bebidas">Bebidas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+
+    <img src="../feijoada/img/banner.png" alt="Banner Feijoada">
+
+    <div class="overlay"></div>
+
+    <div class="banner-content">
+
+      <a href="#feijoadas" class="btn">Ver Cardápio</a>
+    </div>
+
+  </section>
+
+  <section id="feijoadas">
+
+    <div class="titulo">
+      <h2>Nossas Feijoadas</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadatradicional.webp" alt="Feijoada Tradicional">
+
+        <div class="card-content">
+          <h3>Feijoada Tradicional</h3>
+
+          <p>
+            Feijoada tradicional preparada com ingredientes selecionados, sabor marcante e aquele tempero caseiro que
+            abraça a alma.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadacompleta.webp" alt="Feijoada Completa">
+
+        <div class="card-content">
+          <h3>Feijoada Completa</h3>
+
+          <p>
+            Feijoada completa servida com arroz soltinho, couve refogada, farofa crocante e laranja fresca… o combo
+            perfeito pra te deixar feliz e em coma alimentar ao mesmo tempo.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadacarioca.webp" alt="Feijoada Carioca">
+
+        <div class="card-content">
+          <h3>Feijoada Carioca</h3>
+
+          <p>
+            A clássica feijoada carioca, carregada no sabor, no tempero e naquela tradição do Rio que faz qualquer um
+            lamber o prato sem dignidade.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadaparaense.webp" alt="Feijoada Paraense">
+
+        <div class="card-content">
+          <h3>Feijoada Paraense</h3>
+
+          <p>
+            Feijoada paraense com sabores únicos da região amazônica, temperos intensos e aquele toque regional que faz
+            teu paladar viajar direto pro Pará, sem precisar de passaporte.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadaportuguesa.webp" alt="Feijoada Portuguesa">
+
+        <div class="card-content">
+          <h3>Feijoada Portuguesa</h3>
+
+          <p>
+            Feijoada portuguesa rica em sabores tradicionais, com ingredientes marcantes e aquele tempero intenso que
+            parece abraço de vó.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadadomar.webp" alt="Feijoada do Mar">
+
+        <div class="card-content">
+          <h3>Feijoada do Mar</h3>
+
+          <p>
+            Feijoada do mar preparada com frutos do mar selecionados, temperos especiais e um sabor absurdo que parece
+            um loot lendário vindo direto da praia pra sua mesa.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadabranca.webp" alt="Feijoada Branca">
+
+        <div class="card-content">
+          <h3>Feijoada Branca</h3>
+
+          <p>
+            Feijoada branca delicada e cremosa, preparada com feijão branco e ingredientes selecionados, trazendo um
+            sabor sofisticado que humilha muito prato gourmet por aí.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/feijoadavegana.webp" alt="Feijoada Vegana">
+
+        <div class="card-content">
+          <h3>Feijoada Vegana</h3>
+
+          <p>
+            Feijoada vegana feita com ingredientes frescos e muito sabor, trazendo a tradição brasileira em uma versão
+            leve, saudável e absurda de boa.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="bebidas">
+
+    <div class="titulo">
+      <h2>Bebidas</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="../feijoada/img/caipirinha.webp" alt="Caipirinha">
+
+        <div class="card-content">
+          <h3>Caipirinha</h3>
+
+          <p>
+            Caipirinha gelada preparada com limão fresco, açúcar na medida certa e aquele sabor brasileiro que bate
+            diferente… perigo real de querer cinco sem perceber.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/cerveja.webp" alt="Cerveja">
+
+        <div class="card-content">
+          <h3>Cerveja</h3>
+
+          <p>
+            Cerveja estupidamente gelada, cremosa na medida certa e perfeita pra acompanhar uma feijoada daquelas que
+            fazem até o chefe esquecer do trabalho e querer só curtir o momento com os amigos e a família.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/coca-cola.webp" alt="Coca-Cola">
+
+        <div class="card-content">
+          <h3>Coca-Cola</h3>
+
+          <p>
+            coca-cola gelada, a escolha clássica pra acompanhar sua feijoada e garantir aquele combo de sabor que é
+            simplesmente imbatível.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/sucodeuva.webp" alt="Sucos de Uva Natural">
+
+        <div class="card-content">
+          <h3>Suco de Uva Natural</h3>
+
+          <p>
+            Suco de uva natural, refrescante e cheio de sabor, perfeito pra equilibrar a feijoada enquanto te deixa com
+            aquela sensação de frescor que é simplesmente maravilhosa.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/sucodemaracuja.webp" alt="Sucos de Maracuja Natural">
+
+        <div class="card-content">
+          <h3>Suco de Maracuja Natural</h3>
+
+          <p>
+            Suco de maracujá natural, geladinho e refrescante, com aquele sabor tropical que acalma até depois da
+            feijoada mais pesada, trazendo um equilíbrio perfeito pro seu paladar e aquela sensação de frescor que é
+            simplesmente maravilhosa.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/Sucodelaranja.webp" alt="Sucos de Laranja Natural">
+
+        <div class="card-content">
+          <h3>Sucos de Laranja Natural</h3>
+
+          <p>
+            Sucos de laranja natural, fresquinhos e cheios de sabor, a escolha perfeita pra acompanhar sua feijoada e
+            garantir aquele combo de sabor que é simplesmente imbatível.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/aguasemgas.webp" alt="Água sem Gás">
+
+        <div class="card-content">
+          <h3>Água sem Gás</h3>
+
+          <p>
+            Água sem gás pura, leve e extremamente refrescante, a escolha perfeita pra acompanhar sua feijoada e
+            garantir aquele combo de sabor que você nem sabia que precisava.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../feijoada/img/aguacomgas.webp" alt="Água Com Gás">
+
+        <div class="card-content">
+          <h3>Água Com Gás</h3>
+
+          <p>
+            Água com gás pura, leve e extremamente refrescante, a escolha perfeita pra acompanhar sua feijoada e
+            garantir aquele combo de sabor que você nem sabia que precisava.
+          </p>
+        </div>
+      </div>
+
+
+    </div>
+
+  </section>
+
+  <section class="sobre" id="sobre">
+
+<div class="card">
+
+    <div class="titulo">
+      <h2>Sobre Nós</h2>
+    </div>
+
+      <p>
+        Na Quatro Panelas, a paixão pela culinária brasileira virou missão: entregar feijoadas absurdamente saborosas,
+        feitas com carinho, tradição e aquele tempero que faz qualquer um esquecer a dieta em 3 segundos.
+
+        Criado por quatro apaixonados por comida raiz, nosso objetivo é transformar cada refeição em um momento
+        especial,
+        reunindo família, amigos e muita comida boa na mesa. Aqui, cada panela carrega sabor, qualidade e um pouquinho
+        do
+        caos da cozinha brasileira, onde a bagunça é parte do processo e o resultado é sempre uma explosão de sabor que
+        faz você querer repetir a dose, mesmo que seja só pra garantir que o sabor continue na memória por um bom tempo.
+      </p>
+
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+
+    <div class="titulo">
+      <h2>Contato</h2>
+    </div>
+
+    <p>📍 Broklin-SP</p>
+    <p>📞 (11) 96732-2738</p>
+    <p>✉ contato@feijoada_4_panelas.com.br</p>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Feijoada 4 Panelas - Feito por Carlos, Julia, Olivia e Lara</p>
+  </footer>
+
+</body>
+
+</html>

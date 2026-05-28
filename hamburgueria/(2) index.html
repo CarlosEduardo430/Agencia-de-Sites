@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hamburgueria</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        /* BANNER */
+        .hero-banner {
+            width: 100%;
+            max-width: 2100px;
+            height: 400px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .hero-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        /* SOBRE */
+        .sobre {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .sobre h2 {
+            font-size: 40px;
+            color: orange;
+            margin-bottom: 20px;
+        }
+
+        .sobre p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 18px;
+            color: #ccc;
+        }
+
+        /* CARDÁPIO */
+        .cardapio {
+            padding: 60px 20px;
+        }
+
+        .cardapio h2 {
+            text-align: center;
+            font-size: 40px;
+            color: orange;
+            margin-bottom: 40px;
+        }
+
+        .cardapio h2.sub-titulo {
+            font-size: 30px;
+            margin-top: 40px;
+            margin-bottom: 25px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #222;
+            width: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card h3 {
+            color: orange;
+            margin-bottom: 10px;
+        }
+
+        .preco {
+            color: #00ff88;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* CONTATO */
+        .contato {
+            padding: 60px 20px;
+            text-align: center;
+            background: #1b1b1b;
+        }
+
+        .contato h2 {
+            font-size: 40px;
+            color: orange;
+            margin-bottom: 20px;
+        }
+
+        .contato p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        /* RODAPÉ */
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BANNER -->
+    <section class="hero-banner">
+        <img src="../hamburgueria/img/banner-teste.jpg" alt="Bem-vindo, aqui tem burguer, amigos e boas risadas">
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre">
+        <h2>Sobre Nós</h2>
+        <p>
+            Nascemos da paixão por criar o hambúrguer perfeito. Para nós, "artesanal" não é apenas uma palavra, é a
+            nossa regra. Preparamos nossos blends com carnes premium selecionadas, usamos pães sempre fresquinhos e
+            criamos molhos com receitas exclusivas que você só encontra aqui. É Mais do que matar a sua fome, nosso
+            objetivo é entregar uma verdadeira experiência de sabor para você curtir com os amigos e a família. Entre,
+            puxe uma cadeira e prepare-se para a sua nova mordida favorita!
+        </p>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="cardapio">
+        <h2>Nosso Cardápio</h2>
+
+        <!-- LANCHES -->
+        <h2 class="sub-titulo">Hamburguers🍔</h2>
+        <div class="container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="X-Burger">
+                <div class="card-content">
+                    <h3>X-Burger</h3>
+                    <p>Pão, carne, queijo e molho especial.</p>
+                    <div class="preco">R$ 35,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/bigtudo.jpg" alt="Artesão">
+                <div class="card-content">
+                    <h3>Artesão</h3>
+                    <p>Pão, carne, queijo, alface, tomate, picles, cebola e bacon.</p>
+                    <div class="preco">R$ 50,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/rustico.jpg" alt="Rústico Burguer">
+                <div class="card-content">
+                    <h3>Rústico Burguer</h3>
+                    <p>Hambúrguer artesanal que é a cara do brasileiro.</p>
+                    <div class="preco">R$ 45,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/saudavel.jpg" alt="Especial Saudável">
+                <div class="card-content">
+                    <h3>Especial Saudável</h3>
+                    <p>Hambúrguer artesanal totalmente saudável</p>
+                    <div class="preco">R$ 45,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="X-Bacon">
+                <div class="card-content">
+                    <h3>X-Bacon</h3>
+                    <p>Hambúrguer artesanal com bacon crocante.</p>
+                    <div class="preco">R$ 40,00</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PORÇÕES (CORRIGIDO) -->
+        <h2 class="sub-titulo">porções🍟</h2>
+        <div class="container">
+            <div class="card">
+                <img src="../hamburgueria/img/battatafrita.jpg" alt="Batata Suprema">
+                <div class="card-content">
+                    <h3>Batata Suprema</h3>
+                    <p>Porção de batata frita com cheddar e bacon.</p>
+                    <div class="preco">R$ 29,99</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/calabresa.jpg" alt="Batata com Calabresa">
+                <div class="card-content">
+                    <h3>Batata com Calabresa</h3>
+                    <p>Porção de batata frita com Calabresa.</p>
+                    <div class="preco">R$ 39,99</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/batatacanoa.jpg" alt="Batata Canoa">
+                <div class="card-content">
+                    <h3>Batata Canoa</h3>
+                    <p>Porção de batata com molho verde.</p>
+                    <div class="preco">R$ 35,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/porcaodecalabresa.jpg" alt="Calabresa">
+                <div class="card-content">
+                    <h3>Porção de Calabresa</h3>
+                    <p>Porção de Calabresa com cebola.</p>
+                    <div class="preco">R$ 30,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/nuggets.jpg" alt="Porção de Nuggets">
+                <div class="card-content">
+                    <h3>Porção de Nuggets</h3>
+                    <p>Porção de Nuggets com molho barbecue.</p>
+                    <div class="preco">R$ 28,99</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BEBIDAS -->
+        <h2 class="sub-titulo">Bebidas🥤</h2>
+        <div class="container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97" alt="Refrigerante">
+                <div class="card-content">
+                    <h3>Coca-Cola</h3>
+                    <p>Lata 350ml bem gelada.</p>
+                    <div class="preco">R$ 7,99</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/sucodelaranja.jpg" alt="Suco Natural">
+                <div class="card-content">
+                    <h3>Suco de Laranja</h3>
+                    <p>Suco natural de Laranja, de 500ml</p>
+                    <div class="preco">R$ 15,00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/aguacomgas.jpg" alt="Água com Gás">
+                <div class="card-content">
+                    <h3>Água com Gás</h3>
+                    <p>Água da Crystal com Gás, de 500ml</p>
+                    <div class="preco">R$ 3,50</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/aguasemgas.jpg" alt="Água sem Gás">
+                <div class="card-content">
+                    <h3>Água sem Gás</h3>
+                    <p>Água da Crystal sem Gás, de 500ml</p>
+                    <div class="preco">R$ 2,50</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../hamburgueria/img/caipirinha.jpg" alt="Caipirinha">
+                <div class="card-content">
+                    <h3>Caipirinha</h3>
+                    <p>Caipirinha de limão, de 350ml</p>
+                    <div class="preco">R$ 25,00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato">
+        <h2>Contato</h2>
+        <p>📞 (11) 96732-2738</p>
+        <p>📍 Brooklin - SP</p>
+        <p>📸 Instagram: @FourBurguer</p>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>© 2026 Hamburgueria FourBurguer</p>
+    </footer>
+
+</body>
+
+</html>
